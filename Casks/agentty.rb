@@ -1,6 +1,6 @@
 cask "agentty" do
-  version "0.4.13"
-  sha256 "ac15e499ac512e89157c35c354e836b0bc65049d01a62f3d612e8aca193063b4"
+  version "0.4.15"
+  sha256 "6fa77081b39bec16eae45b71a6b3a9f0baf3a00cc3508494cc01320960281752"
 
   url "https://github.com/empty-user77/Agentty/releases/download/v#{version}/Agentty-#{version}-arm64.zip"
   name "Agentty"
